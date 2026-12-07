@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Credit Card Payment - Brew With The Crew</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="credit.css">
+</head>
+<body>
+<header><h3>BREW WITH THE CREW</h3></header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="menu1.html">Menu</a>
+  <a href="cart.html">Cart</a>
+  <a href="about.html">About Us</a>
+</nav>
+
+<main>
+  <section class="credit-page">
+    <h2>CREDIT CARD PAYMENT</h2>
+
+    <div class="summary">
+      <h3>ORDER SUMMARY</h3>
+      <div id="credit-items"></div>
+
+      <div class="total-line">
+        <strong>Total Payment</strong>
+        <strong id="credit-total">₱0.00</strong>
+      </div>
+    </div>
+
+    <div class="credit-form">
+      <h3>ENTER YOUR CARD DETAILS</h3>
+      <p class="demo-note">Demo only: do not enter real payment card information.</p>
+
+      <form id="cardForm">
+        <label for="cardname">Cardholder Name</label>
+        <input type="text" id="cardname" placeholder="Name on card" autocomplete="cc-name" required>
+
+        <label for="cardnumber">Card Number</label>
+        <input type="text" id="cardnumber" placeholder="1234 5678 9012 3456" inputmode="numeric" maxlength="19" autocomplete="off" required>
+
+        <label for="expiry">Expiration Date</label>
+        <input type="month" id="expiry" required>
+
+        <label for="cvv">CVV</label>
+        <input type="password" id="cvv" placeholder="123" inputmode="numeric" maxlength="4" required>
+
+        <button type="submit">Confirm Payment</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <h2>BREW WITH THE CREW</h2>
+  <p>Fresh Coffee. Happy Moments.</p>
+  <p>© 2026 BREW WITH THE CREW</p>
+</footer>
+
+<script src="cart.js"></script>
+<script>
+  renderCart("credit-items", "credit-total");
+
+  document.getElementById("cardForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    if (!getCart().length) {
+      alert("Your cart is empty.");
+      location.href = "menu1.html";
+      return;
+    }
+
+    alert("Demo payment confirmed!");
+    location.href = "thankyou.html";
+  });
+</script>
+</body>
+</html>

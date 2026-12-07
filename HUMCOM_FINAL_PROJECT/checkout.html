@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - Brew With The Crew</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+<header><h3>BREW WITH THE CREW</h3></header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="menu1.html">Menu</a>
+  <a href="cart.html">Cart</a>
+  <a href="about.html">About Us</a>
+</nav>
+
+<main>
+  <section class="content">
+    <h2>CHECKOUT</h2>
+
+    <div id="checkout-items"></div>
+
+    <div class="total-line">
+      <h3>Total Payment</h3>
+      <strong id="checkout-total">₱0.00</strong>
+    </div>
+
+    <section class="payment-section">
+      <h3>CHOOSE YOUR TYPE OF PAYMENT:</h3>
+
+      <label>
+        <input type="radio" name="payment" value="COD">
+        COD - Cash on Delivery
+      </label>
+
+      <label>
+        <input type="radio" name="payment" value="Credit Card">
+        Credit Card
+      </label>
+    </section>
+
+    <div class="actions">
+      <a class="button secondary" href="cart.html">Back to Cart</a>
+      <button type="button" onclick="confirmPayment()">Continue</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <h2>BREW WITH THE CREW</h2>
+  <p>Fresh Coffee. Happy Moments.</p>
+  <p>© 2026 BREW WITH THE CREW</p>
+</footer>
+
+<script src="cart.js"></script>
+<script>
+  renderCart("checkout-items", "checkout-total");
+
+  function confirmPayment() {
+    const cart = getCart();
+
+    if (!cart.length) {
+      alert("Your cart is empty.");
+      return;
+    }
+
+    const choice = document.querySelector('input[name="payment"]:checked');
+
+    if (!choice) {
+      alert("Please choose your type of payment.");
+      return;
+    }
+
+    if (choice.value === "Credit Card") {
+      location.href = "credit.html";
+    } else {
+      location.href = "thankyou.html";
+    }
+  }
+</script>
+</body>
+</html>

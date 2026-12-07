@@ -1,0 +1,150 @@
+
+.about-content {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 25px 25px 0;
+}
+
+.about-content > h2 {
+  text-align: center;
+  color: var(--color-primary);
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.shop-image {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.shop-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.description {
+  font: 17px/1.7 Georgia, serif;
+  text-align: center;
+  margin-top: 18px;
+  letter-spacing: .3px;
+}
+
+.location {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.location h2 {
+  color: var(--color-primary);
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.location-box {
+  background: var(--color-surface);
+  width: 90%;
+  max-width: 650px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.map-pin {
+  width: 22px;
+  height: 22px;
+  background: black;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  margin: 0 auto 15px;
+  position: relative;
+}
+
+.map-pin span {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+  top: 7px;
+  left: 7px;
+}
+
+.location-box h3 {
+  color: var(--color-primary);
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.location-box p {
+  font: 16px/1.5 Georgia, serif;
+}
+
+.contact {
+  margin-top: 30px;
+  color: var(--color-primary);
+}
+
+.contact h2 {
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 900px) {
+  .shop-image {
+    height: 250px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-content {
+    padding: 22px 15px 0;
+  }
+
+  .about-content > h2 {
+    font-size: 23px;
+  }
+
+  .shop-image {
+    height: 190px;
+  }
+
+  .description {
+    font-size: 15px;
+  }
+
+  .location {
+    margin-top: 30px;
+  }
+
+  .location h2 {
+    font-size: 21px;
+  }
+
+  .location-box {
+    width: 100%;
+    padding: 20px 12px;
+  }
+
+  .location-box p {
+    font-size: 14px;
+  }
+
+  .contact h2 {
+    font-size: 20px;
+  }
+
+  .contact p {
+    font-size: 15px;
+  }
+}

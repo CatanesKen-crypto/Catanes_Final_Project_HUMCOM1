@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart - Brew With The Crew</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+<header><h3>BREW WITH THE CREW</h3></header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="menu1.html">Menu</a>
+  <a href="cart.html">Cart</a>
+  <a href="about.html">About Us</a>
+</nav>
+
+<main>
+  <section class="content">
+    <h2>YOUR SHOPPING CART</h2>
+
+    <div id="cart-items"></div>
+
+    <div class="total-line">
+      <h3>Total</h3>
+      <strong id="cart-total">₱0.00</strong>
+    </div>
+
+    <div class="actions">
+      <a class="button" href="menu1.html">Continue Shopping</a>
+      <a class="button" href="checkout.html">Proceed to Checkout</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <h2>BREW WITH THE CREW</h2>
+  <p>Fresh Coffee. Happy Moments.</p>
+  <p>© 2026 BREW WITH THE CREW</p>
+</footer>
+
+<script src="cart.js"></script>
+<script>
+  renderCart("cart-items", "cart-total");
+</script>
+</body>
+</html>

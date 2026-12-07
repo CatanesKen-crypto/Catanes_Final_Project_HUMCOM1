@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Featured Drinks - Page 1</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+<header><h3>BREW WITH THE CREW</h3></header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="menu1.html">Menu</a>
+  <a href="cart.html">Cart</a>
+  <a href="about.html">About Us</a>
+</nav>
+
+<main>
+  <section class="menu-page">
+    <h2>OUR FEATURED DRINKS</h2>
+
+    <section class="drinks">
+      <article class="drink">
+        <img src="iced-caramel-latte.png" alt="Iced Caramel Latte">
+        <h4>Iced Caramel Latte</h4>
+        <p>₱120</p>
+        <button type="button" onclick="addToCart('Iced Caramel Latte', 120)">Add to Cart</button>
+      </article>
+
+      <article class="drink">
+        <img src="iced-mocha.png" alt="Iced Mocha">
+        <h4>Iced Mocha</h4>
+        <p>₱120</p>
+        <button type="button" onclick="addToCart('Iced Mocha', 120)">Add to Cart</button>
+      </article>
+    </section>
+
+    <div class="page-button">
+      <a href="menu2.html">Next Page</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <h2>BREW WITH THE CREW</h2>
+  <p>Fresh Coffee. Happy Moments.</p>
+  <p>© 2026 BREW WITH THE CREW</p>
+</footer>
+
+<script src="cart.js"></script>
+</body>
+</html>

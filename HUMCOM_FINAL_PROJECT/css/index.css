@@ -1,0 +1,177 @@
+/* DESIGN TOKENS */
+:root {
+    --color-primary: #603b26;
+    --color-secondary: #e6c7a5;
+    --color-bg: #eadcc9;
+    --color-surface: #f1f1ef;
+    --color-text: #60402e;
+
+    --font-main: Arial, sans-serif;
+    --font-size-base: 16px;
+    --space-md: 16px;
+}
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    font-size: var(--font-size-base);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+/* HEADER */
+header {
+    padding: 20px 30px;
+}
+
+header h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    color: var(--color-text);
+}
+
+/* NAVIGATION */
+nav {
+    background-color: var(--color-primary);
+    padding: 16px 30px;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--color-secondary);
+}
+
+/* HOMEPAGE CONTENT */
+.hero {
+    padding: 35px 30px;
+    min-height: calc(100vh - 95px);
+}
+
+.hero h1 {
+    color: var(--color-primary);
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-family: Georgia, serif;
+    color: var(--color-text);
+    font-size: 18px;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    margin-bottom: 25px;
+}
+
+/* EXPLORE MENU BUTTON */
+.explore-btn {
+    display: inline-block;
+    background-color: var(--color-primary);
+    color: white;
+    text-decoration: none;
+    padding: 16px 40px;
+    border-radius: 10px;
+    font-family: var(--font-main);
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: 25px;
+}
+
+.explore-btn:hover {
+    background-color: #805638;
+}
+
+/* COFFEE IMAGE */
+.coffee-image {
+    width: 75%;
+    max-width: 850px;
+    height: 420px;
+    margin: 30px auto;
+    overflow: hidden;
+    border: 2px solid black;
+    border-radius: 50px;
+}
+
+.coffee-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* TABLET */
+@media (min-width: 601px) and (max-width: 900px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .coffee-image {
+        width: 85%;
+        height: 320px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    header {
+        padding: 16px;
+    }
+
+    header h3 {
+        font-size: 16px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 25px 18px;
+        min-height: auto;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+        line-height: 1.3;
+        margin-bottom: 12px;
+    }
+
+    .hero p {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .explore-btn {
+        font-size: 15px;
+        padding: 14px 28px;
+        margin-left: 0;
+    }
+
+    .coffee-image {
+        width: 95%;
+        height: 250px;
+        margin: 25px auto;
+        border-radius: 30px;
+    }
+}

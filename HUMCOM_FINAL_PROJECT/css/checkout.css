@@ -1,0 +1,224 @@
+/* DESIGN TOKENS */
+:root {
+    --color-primary: #603b26;
+    --color-secondary: #e6c7a5;
+    --color-bg: #eadcc9;
+    --color-surface: #f1f1ef;
+    --color-text: #60402e;
+
+    --font-main: Arial, sans-serif;
+    --font-size-base: 16px;
+    --space-md: 16px;
+}
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    font-size: var(--font-size-base);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+/* HEADER */
+header {
+    padding: 20px 30px;
+}
+
+header h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    color: var(--color-text);
+}
+
+/* NAVIGATION */
+nav {
+    background-color: var(--color-primary);
+    padding: 16px 30px;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--color-secondary);
+}
+
+/* PAYMENT MAIN SECTION */
+main {
+    min-height: 500px;
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px 30px;
+}
+
+main h2 {
+    text-align: center;
+    color: var(--color-primary);
+    font-size: 28px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+/* SELECTED DRINK */
+.order {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    min-height: 160px;
+    color: var(--color-text);
+}
+
+.order h4 {
+    font-size: 18px;
+}
+
+.order p {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* PAYMENT OPTIONS */
+.payment-section {
+    border-top: 1px solid var(--color-text);
+    padding: 30px;
+    color: var(--color-primary);
+}
+
+.payment-section h4 {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.payment-section label {
+    display: block;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 15px 10px;
+    cursor: pointer;
+}
+
+.payment-section input {
+    margin-right: 10px;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+/* CONFIRM PAYMENT BUTTON */
+.confirm {
+    text-align: center;
+    margin-top: 40px;
+    padding-bottom: 30px;
+}
+
+.confirm button {
+    background-color: var(--color-primary);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 8px;
+    font-family: var(--font-main);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.confirm button:hover {
+    background-color: #805638;
+}
+
+/* TABLET */
+@media (min-width: 601px) and (max-width: 900px) {
+    main {
+        padding: 20px;
+    }
+
+    main h2 {
+        font-size: 25px;
+    }
+
+    .order {
+        padding: 20px 5%;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    header {
+        padding: 16px;
+    }
+
+    header h3 {
+        font-size: 16px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    main {
+        min-height: 400px;
+        padding: 20px 15px;
+    }
+
+    main h2 {
+        font-size: 22px;
+        margin-top: 20px;
+        margin-bottom: 25px;
+    }
+
+    .order {
+        padding: 20px 5%;
+        gap: 15px;
+        min-height: 130px;
+    }
+
+    .order h4 {
+        font-size: 16px;
+    }
+
+    .order p {
+        font-size: 14px;
+    }
+
+    .payment-section {
+        padding: 20px 15px;
+    }
+
+    .payment-section h4 {
+        font-size: 18px;
+    }
+
+    .payment-section label {
+        font-size: 15px;
+        margin: 15px 5px;
+    }
+
+    .confirm {
+        margin-top: 30px;
+    }
+
+    .confirm button {
+        font-size: 15px;
+        padding: 14px 30px;
+    }
+}

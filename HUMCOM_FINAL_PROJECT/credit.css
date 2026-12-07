@@ -1,0 +1,106 @@
+
+.credit-page {
+  max-width: 850px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 30px 25px;
+}
+
+.credit-page > h2 {
+  text-align: center;
+  color: var(--color-primary);
+  font-size: 29px;
+  margin: 15px 0 30px;
+}
+
+.summary,
+.credit-form {
+  background: var(--color-surface);
+  padding: 25px 30px;
+  border-radius: 12px;
+  margin: 20px auto;
+}
+
+.summary h3,
+.credit-form h3 {
+  text-align: center;
+  color: var(--color-primary);
+  font-size: 21px;
+  margin-bottom: 18px;
+}
+
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #cbb9a7;
+}
+
+.total-line {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+  font-size: 20px;
+  color: var(--color-primary);
+}
+
+.credit-form {
+  max-width: 600px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .10);
+}
+
+.credit-form label {
+  display: block;
+  font-size: 17px;
+  font-weight: bold;
+  margin: 17px 0 8px;
+  color: var(--color-primary);
+}
+
+.credit-form input {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #b9a99a;
+  border-radius: 7px;
+  background: white;
+  font-size: 17px;
+}
+
+.credit-form button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 16px;
+  font-size: 17px;
+}
+
+.demo-note {
+  text-align: center;
+  font-size: 14px;
+  color: #76543d;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+  .credit-page {
+    padding: 22px 14px;
+  }
+
+  .credit-page > h2 {
+    font-size: 24px;
+  }
+
+  .summary,
+  .credit-form {
+    padding: 20px 16px;
+  }
+
+  .credit-form label {
+    font-size: 16px;
+  }
+
+  .credit-form input {
+    font-size: 16px;
+  }
+}

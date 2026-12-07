@@ -1,0 +1,42 @@
+.credit-form {
+    width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.credit-form h4 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.credit-form label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+.credit-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.credit-form button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #5b3825;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.credit-form button:hover {
+    background: #3d2519;
+}
